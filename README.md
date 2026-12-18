@@ -24,9 +24,10 @@ Bu paket, yerel bilgisayarında çalıştırabileceğin bir başlangıç projesi
 
 ## Yönetici hesabı
 İlk yönetici hesabı için:
-1. `.env` içinde `ADMIN_EMAIL` ve `ADMIN_PASSWORD` değerlerini belirle.
-2. Sunucu ilk açıldığında bu e-posta ile yönetici hesabı oluşturulur.
-3. Gerçek yayına almadan önce güçlü bir parola kullan ve `.env` dosyasını kimseyle paylaşma.
+1. `.env` içinde `fkfurkan06@gmail.com` ve `Ankara1366
+2. ` değerlerini belirle.
+3. Sunucu ilk açıldığında bu e-posta ile yönetici hesabı oluşturulur.
+4. Gerçek yayına almadan önce güçlü bir parola kullan ve `.env` dosyasını kimseyle paylaşma.
 
 ## Yayına alma öncesi önemli
 - Bu bir başlangıç projesidir; canlı yayına alınmadan önce güvenlik, gizlilik, moderasyon ve mevzuat incelemesi gerekir.
